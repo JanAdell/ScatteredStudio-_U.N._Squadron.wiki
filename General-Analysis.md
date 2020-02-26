@@ -1,6 +1,6 @@
-#General
+## General
 
-#Genre and Characteristics
+## Genre and Characteristics
 
 U.N. Squadron is a horizontal side scroller, which, as the name implies, places the player in an auto-scroll horizontal level (which in this case moves from left to right), where he is given control of a fighter jet and is made to fight a constant stream of enemies with different carachteristics. At the end of each level the player faces a boss.
 
