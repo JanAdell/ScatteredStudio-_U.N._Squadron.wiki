@@ -6,10 +6,10 @@ U.N Squadron is a side scroller shoot 'em up, which has bullet hell elements as 
 
 ## TEAM
 
-Jan Adell Mill 
+Jan Adell Mill - https://github.com/JanAdell
 
 Yilan Shi 
 
 Joaquín Lien Cong Chising 
 
-Maria Garrigolas Ledo
+Maria Garrigolas Ledo - https://github.com/Meeeri08
