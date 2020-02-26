@@ -16,3 +16,5 @@ Yilan Shi
 Joaquín Lien Cong Chising 
 
 Maria Garrigolas Ledo - https://github.com/Meeeri08
+
+[TEAM PHOTO]
