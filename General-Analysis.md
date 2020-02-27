@@ -10,6 +10,10 @@ Implied in the fact that constant enemies swarm the player, the game could also 
 
 ### X-Multiply
 
+### R-Type
+
+## Market Positioning
+
 ### 
 
 
