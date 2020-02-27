@@ -9,12 +9,11 @@ In U.N. Squadron you play as one of three pilots, tasked with fighting back agai
 
 ## TEAM
 
-Jan Adell Mill - https://github.com/JanAdell
-
-Yilan Shi 
-
-Joaquín Lien Cong Chising 
-
-Maria Garrigolas Ledo - https://github.com/Meeeri08
+| NAME | ROLE | GITHUB |
+| ------------- | ------------- | ------------- |
+| Jan Adell Mill  |   | [JanAdell](https://github.com/JanAdell) |
+| Yilan Shi   |  |                       |
+| Joaquín Lien Cong Chising   |   ||
+| Maria Garrigolas Ledo  |   |[Meeeri08](https://github.com/Meeeri08)|
 
 [TEAM PHOTO]
