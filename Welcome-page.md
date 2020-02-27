@@ -1,4 +1,4 @@
-## U.N. Squadron
+# U.N. Squadron
 
 U.N. Squadron is a side scroller shoot 'em up, which has bullet hell elements as well as some slight RPG mechanics. The game, developed and published by Capcom, was first released in 1989 for the CPS arcade, and then later ported to domestic consoles (the first one being the SNES in 1991). In Japan the game was released under the "Area 88" name.
 
@@ -11,9 +11,16 @@ In U.N. Squadron you play as one of three pilots, tasked with fighting back agai
 
 | NAME | ROLE | GITHUB |
 | ------------- | ------------- | ------------- |
-| Jan Adell Mill  |   | [JanAdell](https://github.com/JanAdell) |
-| Yilan Shi   |  |                       |
-| Joaquín Lien Cong Chising   |   |[AliX-Shi](https://github.com/AliX-Shi)|
-| Maria Garrigolas Ledo  |   |[Meeeri08](https://github.com/Meeeri08)|
+| Jan Adell Mill  | Management and Art| [JanAdell](https://github.com/JanAdell) |
+| Yilan Shi   |Art and Design |[AliX-Shi](https://github.com/AliX-Shi) |
+| Joaquín Lien Cong Chising   |   ||
+| Maria Garrigolas Ledo  |Programmer|[Meeeri08](https://github.com/Meeeri08)|
 
 [TEAM PHOTO]
+
+## INDEX
+1. [General Analysis](https://github.com/JanAdell/Project-1/wiki/General-Analysis)
+2. [Design](https://github.com/JanAdell/Project-1/wiki/Design)
+3. [UI](https://github.com/JanAdell/Project-1/wiki/UI)
+4. [Audio](https://github.com/JanAdell/Project-1/wiki/Audio)
+5. [Art](https://github.com/JanAdell/Project-1/wiki/Art)
