@@ -1,4 +1,3 @@
-## General
 
 ## Genre and Characteristics
 
