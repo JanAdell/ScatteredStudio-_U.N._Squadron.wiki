@@ -17,7 +17,7 @@ In U.N. Squadron you play as one of three pilots, tasked with fighting back agai
 | ------------- | ------------- | ------------- |
 | Jan Adell Mill  | Management and Art| [JanAdell](https://github.com/JanAdell) |
 | Yilan Shi   |Art and Design |[AliX-Shi](https://github.com/AliX-Shi) |
-| Joaquín Lien Cong Chising   |   ||
+| Joaquín Lien Cong Chising   | Design |[Noche39](https://github.com/Noche39)|
 | Maria Garrigolas Ledo  |Programmer|[Meeeri08](https://github.com/Meeeri08)|
 
 [TEAM PHOTO]
