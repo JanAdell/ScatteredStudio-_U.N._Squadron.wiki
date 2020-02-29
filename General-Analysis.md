@@ -34,6 +34,73 @@ With all that in mind, the game positioned itself as an elongation of the manga 
 
 ## Technical Profile
 
+### CPS Arcade
+
+Even though we are analysing mainly the SNES, U.N. Squadron had it's first steps in aracde machines, making them an important element to keep in mind as well.
+
+The game was released for the CP System (CPS in short), which was developed by Capcom. The CPS was Capcom's attempt at moving away from unique game arcade system boards to multiple game ones, making the CP System able to hold multiple games in the form of ROM cartridges.
+
+
+### Super Nintendo Entertainment System
+
+Since we'll be replicating part of the SNES U.N. Squadrom version, we've delved deeper into it's technical profile, in comparison to the CPS.
+
+#### CPU 
+
+The system has a Ricoh 5A22 CPU, which has a clock speed of 3.52 MHz, altough it is known to slow down to 2.68 MHz or 1.79 MHz when accessing slower periferials. It is a derivate of the 16-bit WDC 65C816 microprocessor.
+
+#### Memory
+
+The console has access to 128 KB of RAM used for general purpose, a 64KB SRAM dedicated to the video subsystem and another 64 KB SRAM dedicated to the audio one.  
+
+#### Display
+
+The SNES allowed various resolutions, both progressive (drawn line to line) and interlaced (drawing separated lines and then filling the rest, allowing for a perception of increased frame rate whithout extra consumption). Video in the SNES is managed by a picture processing unit (PPU) which clocks by the same signal the CPU does, generating a pixel every two or four cycles.
+
+The system usually ran at 60 frames per second, but depending on periferials and performance of the game it could also run at 30.
+
+In order from lowest to highest:
+
+**Progressive:**
+
+* 256×224 (8:7)
+* 512×224 (16:7)
+* 256×239 (256:239)
+* 512×239 (512:239)
+
+**Interlaced:** 
+
+* 512×448 (8:7)
+* 512×478 (256:239)
+
+The video subsystem allowed for a total of 32768 colors, allowing 128 sprites to be shwon simultaneously, 32 per line, up to 64x64 pixels (also including smaller sizes). The system also could manage as far as 4 background images, each being able to be up to 1024x1024.
+
+There were also various effects regarding video which were avaliable, like pixelization or color addition and subtraction.
+
+The PPU of the SNES allowed 8 different modes, each with different layer and color codings, in order to allow programmers a wide range of freedom. 
+
+#### Audio
+
+The audio subsystem, called the S-SMP is a processor composed by an 8-bit CPU as well as a 16-bit Digital Signal Processor (DSP). Being designed by Sony, this subsystem is completely independent to the rest of the system.
+
+Having a clocking speed of 24.576 MHz, the subsystems can produce stereo sounds, composed by an output coming from 8 different channels. The audio coming from said channels was generated using 16-bit audio samples and adding effects to them. 
+
+#### Storage
+
+Cartridges for the games allowed the user to save their in-game data in them. The games contained in these cartridges could range from 0.25 MB to 6 MB. Since so little space was needed even for the games themselves, save files for them would usually be described in megabits, making it easier to just allow storage in the cartridge itself.
+
+At first the biggest game seen was 4 MB in storage space, but the SNES' 2 biggest titles, "Tales of Phantasia" and "Star Ocean", which were both 6MB, upped this cap.
+
+#### Regional Lockout
+
+This is a theme we don't usually analyze in thechnical profiles, since it is usually encapsules differences in the console's build (both in hardware and software) depending on the region or country it was sold.
+
+## History of the Game
+
+U.N. Squadron was released by Capcom for the CPS Arcade in 1989, and then in 1991 ported to the SNES. 
+
+The game was designed with the intent in mind of filling a niche of giving players and potential buyers a base of already known characters to fall into when coming into the game, considering the franchises previous success in both it's manga series and OVA.
+
 
 
 **(SE TIENE QUE HABLAR DE:**
