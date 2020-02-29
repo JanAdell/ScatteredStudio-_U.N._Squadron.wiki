@@ -9,6 +9,14 @@ Aesthetically the game uses patterns of darker and less vivid colors to enhance 
 It might be important to note that this trend is something which the game picked up from the manga, famous for having high level of detail when it came to machinery or inorganic objects, while having a very distinc and much more inconsistent style when it came to people (which is a feature specially noticeable in the comic series).
 
 
+<p align="center">
+  <img width="390" height="450" src="https://raw.githubusercontent.com/JanAdell/Project-1/master/Wiki%20Contents/Art/077c99e02c9a1c630160b2368a8c973d.jpg">
+</p>
+
+![](https://raw.githubusercontent.com/JanAdell/Project-1/master/Wiki%20Contents/Art/unnamed.jpg)
+
+
+
 
 **- Art (25%):**
 
