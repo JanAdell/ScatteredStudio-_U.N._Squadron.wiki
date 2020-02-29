@@ -13,8 +13,16 @@ It might be important to note that this trend is something which the game picked
   <img width="390" height="450" src="https://raw.githubusercontent.com/JanAdell/Project-1/master/Wiki%20Contents/Art/077c99e02c9a1c630160b2368a8c973d.jpg">
 </p>
 
-![](https://raw.githubusercontent.com/JanAdell/Project-1/master/Wiki%20Contents/Art/unnamed.jpg)
+![](https://raw.githubusercontent.com/JanAdell/Project-1/master/Wiki%20Contents/Art/Area-88-SFC-JP.jpg)
 
+> Promocional art for the game, where we can see the gap used between the more realist and fictional approaches.
+
+Since the game was heavily influenced by its other media predecessors aesthetically, there's a lack of concept art for both characters and game related elements. We can, however, use the animated series and manga series to compare.
+
+
+![](https://raw.githubusercontent.com/JanAdell/Project-1/master/Wiki%20Contents/Art/area-88-ova.jpg)
+
+> Promocional material for both the manga series (left) and 1985 OVA (right).
 
 
 
