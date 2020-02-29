@@ -2,7 +2,13 @@
 
 ## Mood Analysis
 
-U.N. Squadron follows two main trends regarding to its art. 
+U.N. Squadron uses both realism and more fictional approaches simultaneously in order to create a midway between a military accurate game (which both the manga and OVA were acclaimed for) and a universe where players can play as pilots from their beloved Area 88 series, having an anime aesthetic with stilized features.
+
+Aesthetically the game uses patterns of darker and less vivid colors to enhance the military feeling which accompanies the narrative. Bues, blacks, browns, greys and greens are predominant. However, instances of more vivid colors can be seen, relating back to the use of realist and fictional approaches, when characters appear. 
+
+It might be important to note that this trend is something which the game picked up from the manga, famous for having high level of detail when it came to machinery or inorganic objects, while having a very distinc and much more inconsistent style when it came to people (which is a feature specially noticeable in the comic series).
+
+
 
 **- Art (25%):**
 
