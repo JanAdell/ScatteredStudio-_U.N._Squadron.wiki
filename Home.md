@@ -22,7 +22,7 @@ In U.N. Squadron you play as one of three pilots, tasked with fighting back agai
 | Joaquín Lien Cong Chising   | Design |[Noche39](https://github.com/Noche39)|
 | Maria Garrigolas Ledo  |Programmer|[Meeeri08](https://github.com/Meeeri08)|
 
-![](https://ibb.co/MDSk1kS)
+![](https://raw.githubusercontent.com/JanAdell/ScatteredStudio-_U.N._Squadron/master/Wiki%20Contents/Home/FOTOGRUP.jpeg)
 
 ## INDEX
 1. [General Analysis](https://github.com/JanAdell/Project-1/wiki/General-Analysis)
