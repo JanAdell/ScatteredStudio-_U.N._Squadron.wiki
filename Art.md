@@ -1,3 +1,9 @@
+
+
+## Mood Analysis
+
+U.N. Squadron follows two main trends regarding to its art. 
+
 **- Art (25%):**
 
 **- Mood analysis: analysis of the game art mood (humoristic, sci-fi, …) along with concept art.**
