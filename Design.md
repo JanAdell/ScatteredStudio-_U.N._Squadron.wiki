@@ -2,7 +2,7 @@
 
 U.N. Squadron has little narrative  in it. We have a premise, which is fighting against an arms dealers group named Project 4, but its not elaborated on. Since the game is based on a pre-existing piece of narrative, the game only takes its aesthetic and characters to create an unrelated experience.
 
-## Basic Mechanics
+## Basic Actions
 
 Since the game is a side scroller shoot 'em up, the player will be restricted to mainly 2 actions, moving and shooting. As we'll explain later, these two actions can be either restricted or enhanced depending on character selection, plane and weapon selection.
 
@@ -14,11 +14,19 @@ While in the arcade version each playable carachter was differentiated by which 
 
 The main character of the manga series, in game he upgrades his weapons at a faster rate than the other pilots. 
 
+### Mickey Simon
+
+### Greg Gates
+
+<p align="center">
+  <img width="500" height="443" src="https://raw.githubusercontent.com/JanAdell/ScatteredStudio-_U.N._Squadron/master/Wiki%20Contents/Design/tumblr_mx0f6hejPS1t0ow0mo1_r1_500.gif">
+</p>
+
 ## Progression 
 
 In U.N. Squadron we find a progression system which borrows elements from RPG games. This progression system is based on allowing the player to make a first character choice (each having strong and weak points), leveling them up as you play, and then purchasing planes and leveling them up as well to enhance their weapons.
 
-New planes and weapons
+New planes and weapons are purchased through currency 
 
 ## Power Ups and Weapons
 
