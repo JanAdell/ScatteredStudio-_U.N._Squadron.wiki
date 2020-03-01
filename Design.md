@@ -16,9 +16,15 @@ While in the arcade version each playable carachter was differentiated by which 
 
 The main character of the manga series, in game he upgrades his weapons at a faster rate than the other pilots. 
 
+![](https://raw.githubusercontent.com/JanAdell/ScatteredStudio-_U.N._Squadron/master/Wiki%20Contents/Design/1049060-shin.jpg)
+
 ### Mickey Simon
 
+![](https://raw.githubusercontent.com/JanAdell/ScatteredStudio-_U.N._Squadron/master/Wiki%20Contents/Design/1049061-mickey.jpg)
+
 ### Greg Gates
+
+![](https://raw.githubusercontent.com/JanAdell/ScatteredStudio-_U.N._Squadron/master/Wiki%20Contents/Design/1049062-greg.jpg)
 
 <p align="center">
   <img width="500" height="443" src="https://raw.githubusercontent.com/JanAdell/ScatteredStudio-_U.N._Squadron/master/Wiki%20Contents/Design/tumblr_mx0f6hejPS1t0ow0mo1_r1_500.gif">
@@ -36,9 +42,26 @@ New planes and weapons are purchased through currency
 
 ## Planes
 
+F-8E Crusader - Starter aircraft.
+F-20 Tigershark
+F-14D Tomcat
+A-10 Thunderbolt II
+YF-23 Stealth Ray
+F-200 Efreet
+
 ## Puntuation and Currency 
 
+The player gains points as he destroys enemies. Enemies can have different point values, but the change from points to money is always the same, 100 points equals 300$.
+
+There are also ways in which the player can earn money directly. In missions with bonus stars the player gets 50.000$ for each life lost if the mission is completed. There are also supply truck missions which award the player with 20.000$.
+
 ## Types of enemies 
+
+We can mainly find two types of enemies in U.N. Squadron, air units and ground units.
+
+Air units are the principal enemy throughout the game, since they appear in every level. Ground units are present in a lot of levels as well, but since some levels take place in the sky or not in a place with solid ground, they're not found in every mission.
+
+
 
 ## Map
 
