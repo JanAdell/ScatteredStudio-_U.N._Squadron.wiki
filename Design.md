@@ -92,6 +92,10 @@ Planes are the way for the player to be able to use different purchasable specia
 
 * F-200 Efreet
 
+<p align="center">
+  <img width="500" height="443" src="https://raw.githubusercontent.com/JanAdell/ScatteredStudio-_U.N._Squadron/master/Wiki%20Contents/Design/images.png">
+</p>
+
 ## Puntuation and Currency 
 
 The player gains points as he destroys enemies. Enemies can have different point values, but the change from points to money is always the same, 100 points equals 300$.
