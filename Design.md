@@ -226,4 +226,4 @@ This level pins the player against all the threats he's faced before, as well as
 
 * **Project 4 Ship**: This is the final boss of the game. The fight is based on the player stripping the enemy plane of its defenses (destroying its weapons and hull), until a blue orb is exposed. The blue orb works as weak spot, which the player needs to focus on.
 
-# Need images to add to each theme
+# Need images to add to each theme/Maybe more detail needed on levels and bosses
