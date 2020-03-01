@@ -1,7 +1,7 @@
 
 In the beginning we can see this screen
 <p align="center">
-  <img width="500" height="250" src="https://raw.githubusercontent.com/JanAdell/ScatteredStudio-_U.N._Squadron/master/Wiki%20Contents/UI/start.webp">
+  <img width="500" height="250" src="https://github.com/JanAdell/ScatteredStudio-_U.N._Squadron/blob/master/Wiki%20Contents/UI/start.jpg?raw=true">
 </p>
 Where the game’s logo appears and the title with the copyright. Before playing, we can do changes in option mode wich include game mode, sound mode and control pad
 <p align="center">
