@@ -27,12 +27,3 @@
 | [23.RANKING THEME](https://github.com/JanAdell/ScatteredStudio-_U.N._Squadron/blob/master/Wiki%20Contents/AUDIO/25Ranking%20Theme.mp3) | ![image](https://github.com/JanAdell/ScatteredStudio-_U.N._Squadron/blob/master/Wiki%20Contents/AUDIO/25RankingTheme.png) |
 | [24.UNUSED THEME](https://github.com/JanAdell/ScatteredStudio-_U.N._Squadron/blob/master/Wiki%20Contents/AUDIO/26Unused%20Theme.mp3) | ---------- |
 | [25.GAME OVER](https://github.com/JanAdell/ScatteredStudio-_U.N._Squadron/blob/master/Wiki%20Contents/AUDIO/20Game%20Over.mp3) | ![image](https://github.com/JanAdell/ScatteredStudio-_U.N._Squadron/blob/master/Wiki%20Contents/AUDIO/gameover.png) |
-
-
-**- Audio (10%):**
-
-**- Music: List of each music track with a screenshot of the area where it plays (use ogg format).**
-
-**- FX: List of effects that the game use and the events that fire them (use wav format).**
-
-**- Individual links to all the files in wav and ogg format**
