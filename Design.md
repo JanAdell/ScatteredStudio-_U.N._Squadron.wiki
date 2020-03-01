@@ -2,9 +2,11 @@
 
 U.N. Squadron has little narrative  in it. We have a premise, which is fighting against an arms dealers group named Project 4, but its not elaborated on. Since the game is based on a pre-existing piece of narrative, the game only takes its aesthetic and characters to create an unrelated experience.
 
-## Basic Actions
+## Basics
 
 Since the game is a side scroller shoot 'em up, the player will be restricted to mainly 2 actions, moving and shooting. As we'll explain later, these two actions can be either restricted or enhanced depending on character selection, plane and weapon selection.
+
+## Controls
 
 ## Playable Characters
 
@@ -30,15 +32,19 @@ New planes and weapons are purchased through currency
 
 ## Power Ups and Weapons
 
+## Pick Ups
+
+## Planes
+
+## Puntuation and Currency 
+
+## Types of enemies 
+
+## Map
+
+## Levels and Bosses
 
 
-## Playable Characters
-
-While in the arcade version each playable carachter was differentiated by which plane they piloted, with the addition of progression and plane shop options in the SNES version, they were given different passives in order to still differentiate them and they were made to begin with the same plane.
-
-### Shin Kazama
-
-The main character of the manga series, in game he upgrades his weapons at a faster rate than the other pilots. 
 
 **SE TIENE QUE HABLAR DE**
 
