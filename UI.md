@@ -44,10 +44,16 @@ As can be seen above, the player is shown various kinds of information.
 
 - Blue: The player is displayed both the energy bar and ammo remaining for thier special weapons. The energy bar (bottom left) represents the player's health gauge. When receiving damage said gauge will decrease, making the player loose a life if it reaches 0. The ammo can be seen on the bottom right, and is represented by a numerical value telling the player how many shots of a certain weapon are remaining.
 
-If all lives are lost, an END GAME screen will appear, asking the player if they want to continue or allowing them to quit to main title.
+If the player clears a mission successfully, values and text describing the player's progress will appear before going back to the defriefing section.
 
 <p align="center">
-  <img width="500" height="250" src="https://github.com/JanAdell/ScatteredStudio-_U.N._Squadron/blob/master/Wiki%20Contents/UI/game%20over.jpg?raw=true">
+  <img width="512" height="256" src="https://raw.githubusercontent.com/JanAdell/ScatteredStudio-_U.N._Squadron/master/Wiki%20Contents/UI/stage%20clear.jpg">
+</p>
+
+If all lives are lost, an GAME OVER screen will appear, asking the player if they want to continue or allowing them to quit to main title.
+
+<p align="center">
+  <img width="500" height="300" src="https://github.com/JanAdell/ScatteredStudio-_U.N._Squadron/blob/master/Wiki%20Contents/UI/game%20over.jpg?raw=true">
 </p>
 
 Otherwise, if the player completes the game, a small cinematic were the pilots celebrate victory appears.
