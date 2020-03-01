@@ -50,7 +50,7 @@ The game was released for the CP System (CPS in short), which was developed by C
 
 ### Super Nintendo Entertainment System
 
-Since we'll be replicating part of the SNES U.N. Squadrom version, we've delved deeper into it's technical profile, in comparison to the CPS.
+Since we'll be replicating part of the SNES U.N. Squadron version, we've delved deeper into it's technical profile, in comparison to the CPS.
 
 #### CPU 
 
