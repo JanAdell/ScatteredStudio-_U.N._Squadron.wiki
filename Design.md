@@ -1,3 +1,7 @@
+<p align="center">
+  <img width="600" height="89" src="https://raw.githubusercontent.com/JanAdell/ScatteredStudio-_U.N._Squadron/master/Wiki%20Contents/Design/UNSquadronLogo.png">
+</p>
+
 ## Narrative Structure
 
 U.N. Squadron has little narrative  in it. We have a premise, which is fighting against an arms dealers group named Project 4, but its not elaborated on. Since the game is based on a pre-existing piece of narrative, the game only takes its aesthetic and characters to create an unrelated experience.
@@ -7,6 +11,10 @@ U.N. Squadron has little narrative  in it. We have a premise, which is fighting 
 Since the game is a side scroller shoot 'em up, the player will be restricted to mainly 2 actions, moving and shooting. As we'll explain later, these two actions can be either restricted or enhanced depending on character selection, plane and weapon selection.
 
 When the player is hit with a projectille or collides against an enemy or vertical wall, they enter a state in which the plane is on fire and flying becomes hindered. At the same time, the energy bar decreases (basically working as an hp bar).
+
+<p align="center">
+  <img width="640" height="480" src="https://raw.githubusercontent.com/JanAdell/ScatteredStudio-_U.N._Squadron/master/Wiki%20Contents/Design/un-squadron-03.png">
+</p>
 
 ## Controls
 
@@ -47,7 +55,9 @@ In the game we can find two more characters which are tasking with assisting the
 
 * **McCoy**: Shopkeeper who sells weapons and planes to the player.
 
-
+<p align="center">
+  <img width="522" height="340" src="https://raw.githubusercontent.com/JanAdell/ScatteredStudio-_U.N._Squadron/master/Wiki%20Contents/UI/mission.png">
+</p>
 
 ## Progression 
 
