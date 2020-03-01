@@ -5,6 +5,8 @@ U.N. Squadron is a horizontal side scroller, which, as the name implies, places 
 
 Implied in the fact that constant enemies swarm the player, the game could also be qualified as a bullet hell, considering the proficiency needed to evade enemies and the projectiles they fire and, at the same time, fire themselves and prioritize certain targets. The game facilitates this factor in some instances by providing the player with different boosts and weapons, as well as allowing them to purchase upgrades and new ships (adding some RPG progression elements to the mix).
 
+![](https://github.com/JanAdell/ScatteredStudio-_U.N._Squadron/blob/master/Wiki%20Contents/Design/source.gif)
+
 ## Similar Games
 
 ### X-Multiply
@@ -13,6 +15,8 @@ X-Multiply is an horizontal side-scroller shooter developed and published by Ire
 
 X-Multiply was heavily compared to R-Type (game which we'll talk about later) but had an important containment point by itself. The main power up/power given to the player takes the form of two tentacles attached to the X-002, which the player can position carefully by moving the ship.
 
+![](https://raw.githubusercontent.com/JanAdell/ScatteredStudio-_U.N._Squadron/master/Wiki%20Contents/General%20Analysis/arcade-archives-x-multiply-screenshot-10-ps4-us-09aug2019.jpg)
+
 ### R-Type
 
 R-Type and X-multiply were the two big proposals for side-scrolling shooters by Irem in the 80's, both boasting good popularity, arguably R-Type being the most popular of the both, even though it was an older game (released in 1987, one year before X-multiply).
@@ -20,6 +24,8 @@ R-Type and X-multiply were the two big proposals for side-scrolling shooters by 
 In R-Type, the player is tasked with controlling the R-9A Arrowhead, a spaceship, in order to fend off the alien threat known as Bydo.
 
 While we could claim that X-Multiply was the most innovative of the two, due to the mechanic involving it's tentacles, R-Type was probably the source of that idea, since ingame the player can gain access to the Force, a circular device which works as a shield and weapon simultaneously, and which the player can reposition at will.
+
+![](https://raw.githubusercontent.com/JanAdell/ScatteredStudio-_U.N._Squadron/master/Wiki%20Contents/General%20Analysis/ARC_R-Type.png)
 
 Both R-Type and X-Multiply were critically acclaimed games, but were also regarded as some of the harder titles the genre had seen. R-Type, being more popular, still holds onto some of that reputation today.
 
@@ -40,6 +46,7 @@ Even though we are analysing mainly the SNES, U.N. Squadron had it's first steps
 
 The game was released for the CP System (CPS in short), which was developed by Capcom. The CPS was Capcom's attempt at moving away from unique game arcade system boards to multiple game ones, making the CP System able to hold multiple games in the form of ROM cartridges.
 
+![](https://raw.githubusercontent.com/JanAdell/ScatteredStudio-_U.N._Squadron/master/Wiki%20Contents/General%20Analysis/d7aac34b7b2479267384ee84d0b7866e.jpg)
 
 ### Super Nintendo Entertainment System
 
