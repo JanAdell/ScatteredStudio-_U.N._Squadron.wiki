@@ -65,7 +65,7 @@ Otherwise, if the player completes the game, a small cinematic were the pilots c
 ### Workflow Diagram
 
 <p align="center">
-  <img width="750" height="500" src="https://github.com/JanAdell/ScatteredStudio-_U.N._Squadron/blob/master/Wiki%20Contents/UI/Flow%20diagram.JPG?raw=true">
+  <img width="750" height="500" src="https://github.com/JanAdell/ScatteredStudio-_U.N._Squadron/blob/master/Wiki%20Contents/UI/Flow%20Diagram.JPG?raw=true">
 </p>
 
 As we can see in the workflow diagram, the main loop is contained between the mission or level screens, debriefing screens and shop screens, which continues until the player has either lost or completed the game.  
