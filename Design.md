@@ -1,3 +1,7 @@
+## Narrative Structure
+
+U.N. Squadron has little narrative  in it. We have a premise, which is fighting against an arms dealers group named Project 4, but its not elaborated on. Since the game is based on a pre-existing piece of narrative
+
 **SE TIENE QUE HABLAR DE**
 
 **Design (30%):**
