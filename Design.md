@@ -76,21 +76,28 @@ New planes and weapons are purchased through currency between stages in order to
 
 ## Items
 
+Shin - Lvl 2 = 2 POW; Lvl 3 = 9 POW; Lvl 4 = 18 POW; Lvl 5 = 32 POW; 
+Lvl 6 = 56 POW; Lvl 7 = 80 POW
+Mickey - Lvl 2 = 3 POW; Lvl 3 = 12 POW; Lvl 4 = 22; Lvl 5 = 37 POW
+Greg - Lvl 2 = 4 POW; Lvl 3 = 15 POW; Lvl 4 = 26; Lvl 5 = 42 POW
+
 ## Planes
 
 Planes are the way for the player to be able to use different purchasable special weapons. Each plane allows different special weapon choices to buy from the shop, when unlocked.
 
-* **F-8E Crusader**: Starter aircraft for every playable character.
+All the plains have a level, which relates to their default weapon, the vulcan cannon (normal fire). Some planes can level up to higher values than others.
 
-* **F-20 Tigershark**
+* **F-8E Crusader**: Starter aircraft for every playable character. Can carry basic equipment, and level up to a maximum of 5.
 
-* F-14D Tomcat
+* **F-20 Tigershark ($250,000)**: Plane optimized to be an all-rounder against both aerial and terrestrial enemies. Can reach a maximum level of 5.
 
-* A-10 Thunderbolt II
+* **F-14D Tomcat ($300,000)**: Plane optimized for forward attacks. Can reach a maximum level of 5.
 
-* YF-23 Stealth Ray
+* **A-10 Thunderbolt II ($350,000)**: Plane optimized to fight against terrestrial enemies, adapted to equip the largest amount of ground weapons. Can reach a maximum level of 3.
 
-* F-200 Efreet
+* **YF-23 Stealth Ray ($500,000)**: Plane optimized for aerial combat, adapted to equip upward firing weapons. Can reach a maximum level of 6.
+
+* **F-200 Efreet ($1,000,000)**: Plane built to carry every special weapon in large quantities. Can reach a maximum level of 7.
 
 <p align="center">
   <img width="500" height="443" src="https://raw.githubusercontent.com/JanAdell/ScatteredStudio-_U.N._Squadron/master/Wiki%20Contents/Design/images.png">
@@ -113,21 +120,14 @@ We can classify all enemies, ariborne or ground based, into two groups. One hitt
 
 ## Levels and Bosses
 
+Frontline Base -- Missile Tank
+Thunderstorm -- Stealth Bomber
+Forest -- Forest Fortress
+Desert -- Ground Carrier
+Clouds -- Stealth Fighters (Mercenaries)
+Ocean 1 -- Nuclear Submarine 'Seavet'
+Ocean 2 -- Battleship 'Minks'
+Canyon -- SR-71 Blackbird
+Cave -- Ceiling Machine
+Project 4 Base -- Sub-Boss: VTOL aircraft -- Boss: Project 4 ship
 
-
-**SE TIENE QUE HABLAR DE**
-
-**Design (30%):**
-**- Narrative structure: Description of the background storyline for the game**
-
-**- Analysis of each level: difficulty, items / power-ups / enemies / bosses. Collision layout.**
-
-**- Gameplay: Describe the mechanics of how the player actually plays the game. What rules**
-**does the game implement? What objects need to be defined, what events need to be raised,**
-**and what actions are fired for each event? It may be useful to break the objects down into**
-**subcategories - player character, 'non-player characters' (e.g. 'monsters'), room objects**
-**(walls, doors), scoring/health objects (treasure, fuel pellets, first aid kits etc.), controller**
-**objects etc.**
-
-**- Controls: Describe the user controls and how these relate to user actions**
-**(keyboard/mouse/gamepad)**
