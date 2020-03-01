@@ -158,17 +158,72 @@ Air units are the principal enemy throughout the game, since they appear in ever
 
 We can classify all enemies, ariborne or ground based, into two groups. One hittable enemies and non-one hittable enemies. 
 
+One hittable enemies reward 100 or 200 points. One hittable enemies which reward 200 points usually have harder patterns to avoid or tracking attacks, while 100 point ones have more linear movement or predictable and slow attacks.
+
+A part from bosses we can find multiple enemies which wistand multiple hits from our vulcan weapon. These usually act as focus point during certain level sections and reward 400 points upon destruction.
 
 ## Levels and Bosses
 
-Frontline Base -- Missile Tank
-Thunderstorm -- Stealth Bomber
-Forest -- Forest Fortress
-Desert -- Ground Carrier
-Clouds -- Stealth Fighters (Mercenaries)
-Ocean 1 -- Nuclear Submarine 'Seavet'
-Ocean 2 -- Battleship 'Minks'
-Canyon -- SR-71 Blackbird
-Cave -- Ceiling Machine
-Project 4 Base -- Sub-Boss: VTOL aircraft -- Boss: Project 4 ship
+### Frontline Base 
 
+A straightforward level with both air and ground enemy units, and some vertical walls the player has to avoid. The vertical walls usually hold anti-air artillery units which the player has to either avoid at all costs or prioritize destroying.
+ 
+* **Missile Tank**: A simple boss with almost no movement. Has 2 attacks consisting of a linear barrage of missiles and guided missiles. The glowing beacon can be shot to destroy the guided missiles as they are going to be fired.
+
+### Thunderstorm  
+
+A completely aerial level, with enemy planes flying in formation from one end to the other of the screen as well as tougher enemies in the form of jets which shoot hooks at the player.
+
+* **Stealth Bomber**: This boss has 2 main weapons, a rear firing cannon and mines which scatter into 8 shots (which are fired in pairs). 
+
+### Forest 
+
+This level places the player in the center of a populated forest, having him deal with both air and ground units, as well as enemies hidden within the foliage. A new enemy unit is introduced in this level which floats near the player.
+
+* **Forest Fortress**: A slow attacking boss which has canons and missile launchers. The missile launchers act as weak spots when open.
+
+### Desert  
+
+This level makes the player traverse a desert and some caves as he fends off the enemy. It boasts a high number of ground units.
+
+* **Ground Carrier**: This boss can release smaller enemy planes, shoot artillery vertically, as well as shoot missiles and canonballs to the player. The vertical artillery and the plane release bays can be disabled by attacking them in the precise instance (when about to fire or when flashing yellow respectively).
+
+### Clouds 
+
+Another aerial based level, where the player is forced to dodge heavily due to the enemy planes patterns.
+
+* **Stealth Fighters**: The boss consists of three Stealth Bombers of smaller size which can shoot missiles forward and spread shots backwards. 
+
+### Ocean 1 
+
+This level is based on air to water combat, making the player fight off a submarine which barrages him with attacks. While the fight unfolds an enemy unit will fly around trying to harm the player.
+
+* **Nuclear Submarine 'Seavet'**: This boss uses two different attacks, a big missile which causes an AOE explosion and a vertical artillery barrage which explodes into mines which then descend slowly.
+
+### Ocean 2 
+
+A level where the player has to fight against a whole fleet of air and ground enemies above an aircraft.
+
+* **Battleship 'Minks'**: This boss fight is based on the player facing a much bigger enemy which has multiple weapons. The player has to destroy all the elements (weapons, communication towers, etc) on the ship to win the fight.
+
+### Canyon 
+
+This level takes place inside a canyon and presents new elements, like the automated guns inside rocks or napalm dropping planes.
+
+* **SR-71 Blackbird**: This boss has two attacks, a barrage of seeking missiles and a bigger single fire missile which is not seeking.
+
+### Cave
+
+In this level the player will be placed in a cavern where an overwhelming amount of enemies will be attacking him simultaneously from every angle.
+
+* Ceiling Machine: This boss attacks the player with his pair of flamethrowers, as well as the support of smaller flamethrowers and cannons mounted on conveyor belts. It has a blue orb as weakspot. Since this boss hangs from the ceiling it might be hard to deal with forward facing weapons.
+
+### Project 4 Base 
+
+This level pins the player against all the threats he's faced before, as well as a Sub-boss before the final fight inside Project 4's base.
+
+* **Sub-Boss, VTOL Aircraft**: This boss hoasts a wide range of weapons, being able to fire diagonaly downwards, as well as fire missiles both upwards and downwards (the latter following the ground once they reach the lowest point).
+
+* **Project 4 Ship**: This is the final boss of the game. The fight is based on the player stripping the enemy plane of its defenses (destroying its weapons and hull), until a blue orb is exposed. The blue orb works as weak spot, which the player needs to focus on.
+
+# Need images to add to each theme
