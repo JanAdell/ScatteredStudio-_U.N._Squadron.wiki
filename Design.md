@@ -39,6 +39,15 @@ The sturdiest of the three units, being able to take more hits than the other tw
 
 ![](https://raw.githubusercontent.com/JanAdell/ScatteredStudio-_U.N._Squadron/master/Wiki%20Contents/Design/1049062-greg.jpg)
 
+## Other Characters
+
+In the game we can find two more characters which are tasking with assisting the player in each mission.
+
+* **Commander Saki Vashtal**: Commanding officer at U.N. Squadron. Briefs the player on their mission and informs them of the payout destined to destroying the main target.
+
+* **McCoy**: Shopkeeper who sells weapons and planes to the player.
+
+
 
 ## Progression 
 
@@ -141,7 +150,7 @@ All the plains have a level, which relates to their default weapon, the vulcan c
 * **F-200 Efreet ($1,000,000)**: Plane built to carry every special weapon in large quantities. Can reach a maximum level of 7.
 
 <p align="center">
-  <img width="500" height="443" src="https://raw.githubusercontent.com/JanAdell/ScatteredStudio-_U.N._Squadron/master/Wiki%20Contents/Design/images.png">
+  <img width="700" height="613" src="https://raw.githubusercontent.com/JanAdell/ScatteredStudio-_U.N._Squadron/master/Wiki%20Contents/Design/us6.png">
 </p>
 
 ## Puntuation and Currency 
