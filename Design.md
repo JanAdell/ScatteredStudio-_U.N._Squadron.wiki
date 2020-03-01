@@ -6,7 +6,11 @@ U.N. Squadron has little narrative  in it. We have a premise, which is fighting 
 
 Since the game is a side scroller shoot 'em up, the player will be restricted to mainly 2 actions, moving and shooting. As we'll explain later, these two actions can be either restricted or enhanced depending on character selection, plane and weapon selection.
 
+When the player is hit with a projectille or collides against an enemy or vertical wall, they enter a state in which the plane is on fire and flying becomes hindered. At the same time, the energy bar decreases (basically working as an hp bar).
+
 ## Controls
+
+The player can move in 8 degrees of movement with the D-pad or joystick. For attack related imputs there are only 3, shooting the base weapon, using the special weapon, or switching between special weapons (in case of having more than 1).
 
 ## Playable Characters
 
@@ -20,9 +24,13 @@ The main character of the manga series, in game he upgrades his weapons at a fas
 
 ### Mickey Simon
 
+Mickey can use more than one special weapon at a time. It is also noteworthy that special ammo caches will grant him double the refilled ammo.
+
 ![](https://raw.githubusercontent.com/JanAdell/ScatteredStudio-_U.N._Squadron/master/Wiki%20Contents/Design/1049061-mickey.jpg)
 
 ### Greg Gates
+
+The sturdiest of the three units, being able to take more hits than the other two and having no downtime when hit.
 
 ![](https://raw.githubusercontent.com/JanAdell/ScatteredStudio-_U.N._Squadron/master/Wiki%20Contents/Design/1049062-greg.jpg)
 
@@ -34,20 +42,47 @@ The main character of the manga series, in game he upgrades his weapons at a fas
 
 In U.N. Squadron we find a progression system which borrows elements from RPG games. This progression system is based on allowing the player to make a first character choice (each having strong and weak points), leveling them up as you play, and then purchasing planes and leveling them up as well to enhance their weapons.
 
-New planes and weapons are purchased through currency 
+New planes and weapons are purchased through currency between stages in order to allow the player enhance their arsenal. 
 
-## Power Ups and Weapons
+## Weapons
 
-## Pick Ups
+* **Cluster Bomb**: Upon activation a ring of explosions emanates from the ship outwards hitting a delimited range from the position it was casted.
+
+* **Phoenix**: 3 missiles which seek enemies when fired.
+
+* **Falcon**: A missile which drops to the lowest part of the screen and starts moving forward until colliding with something.
+
+* **Bullpup**: Upon activation five missiles are propelled forward and then fan outward.
+
+* **Supershell**: A heavy calibre laser which fires forward and allows to hit multiple enemies at once.
+
+* **Thunder Laser**: 3 beams are shot from the plane, one movin forwards, and the other two diagonally upward and downward respectively.
+
+* **Bomb**: An explosive which is released downward.
+
+* **Napalm**: A projectile which, upon reaching the floor, causes flames to spread both forward and backward from point of impact.
+
+* **Gunpod**: A gun which allows the player, upon activation, to shoot diagonally forward.
+
+* **Sailing Missile**: 3 missiles which are propelled upwards.
+
+* **Mega Crush**: Destroys everything on screen.
+
+## Items
 
 ## Planes
 
-F-8E Crusader - Starter aircraft.
-F-20 Tigershark
-F-14D Tomcat
-A-10 Thunderbolt II
-YF-23 Stealth Ray
-F-200 Efreet
+* F-8E Crusader - Starter aircraft.
+
+* F-20 Tigershark
+
+* F-14D Tomcat
+
+* A-10 Thunderbolt II
+
+* YF-23 Stealth Ray
+
+* F-200 Efreet
 
 ## Puntuation and Currency 
 
@@ -61,9 +96,8 @@ We can mainly find two types of enemies in U.N. Squadron, air units and ground u
 
 Air units are the principal enemy throughout the game, since they appear in every level. Ground units are present in a lot of levels as well, but since some levels take place in the sky or not in a place with solid ground, they're not found in every mission.
 
+We can classify all enemies, ariborne or ground based, into two groups. One hittable enemies and non-one hittable enemies. 
 
-
-## Map
 
 ## Levels and Bosses
 
