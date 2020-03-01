@@ -5,7 +5,9 @@ U.N. Squadron is a horizontal side scroller, which, as the name implies, places 
 
 Implied in the fact that constant enemies swarm the player, the game could also be qualified as a bullet hell, considering the proficiency needed to evade enemies and the projectiles they fire and, at the same time, fire themselves and prioritize certain targets. The game facilitates this factor in some instances by providing the player with different boosts and weapons, as well as allowing them to purchase upgrades and new ships (adding some RPG progression elements to the mix).
 
-![](https://github.com/JanAdell/ScatteredStudio-_U.N._Squadron/blob/master/Wiki%20Contents/Design/source.gif)
+<p align="center">
+  <img width="500" height="443" src="https://github.com/JanAdell/ScatteredStudio-_U.N._Squadron/blob/master/Wiki%20Contents/Design/source.gif">
+</p>
 
 ## Similar Games
 
@@ -25,7 +27,10 @@ In R-Type, the player is tasked with controlling the R-9A Arrowhead, a spaceship
 
 While we could claim that X-Multiply was the most innovative of the two, due to the mechanic involving it's tentacles, R-Type was probably the source of that idea, since ingame the player can gain access to the Force, a circular device which works as a shield and weapon simultaneously, and which the player can reposition at will.
 
-![](https://raw.githubusercontent.com/JanAdell/ScatteredStudio-_U.N._Squadron/master/Wiki%20Contents/General%20Analysis/ARC_R-Type.png)
+<p align="center">
+  <img width="500" height="443" src="https://raw.githubusercontent.com/JanAdell/ScatteredStudio-_U.N._Squadron/master/Wiki%20Contents/General%20Analysis/ARC_R-Type.png">
+</p>
+
 
 Both R-Type and X-Multiply were critically acclaimed games, but were also regarded as some of the harder titles the genre had seen. R-Type, being more popular, still holds onto some of that reputation today.
 
@@ -51,6 +56,9 @@ The game was released for the CP System (CPS in short), which was developed by C
 ### Super Nintendo Entertainment System
 
 Since we'll be replicating part of the SNES U.N. Squadron version, we've delved deeper into it's technical profile, in comparison to the CPS.
+
+![](https://raw.githubusercontent.com/JanAdell/ScatteredStudio-_U.N._Squadron/master/Wiki%20Contents/General%20Analysis/SNES.jpg)
+![](https://raw.githubusercontent.com/JanAdell/ScatteredStudio-_U.N._Squadron/master/Wiki%20Contents/General%20Analysis/us1.jpg)
 
 #### CPU 
 
@@ -101,6 +109,10 @@ At first the biggest game seen was 4 MB in storage space, but the SNES' 2 bigges
 #### Regional Lockout
 
 This is a theme we don't usually analyze in thechnical profiles, since it is usually encapsules differences in the console's build (both in hardware and software) depending on the region or country it was sold.
+
+![](https://raw.githubusercontent.com/JanAdell/ScatteredStudio-_U.N._Squadron/master/Wiki%20Contents/General%20Analysis/SNES_Cartridge_Comparison_bottom.jpg)
+> Two SNES cartridges from the Japanese(Top) and US(Bottom) versions.
+
 
 ## History of the Game
 
