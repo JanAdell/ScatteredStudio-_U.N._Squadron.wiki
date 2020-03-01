@@ -44,7 +44,7 @@ The sturdiest of the three units, being able to take more hits than the other tw
 
 In U.N. Squadron we find a progression system which borrows elements from RPG games. This progression system is based on allowing the player to make a first character choice (each having strong and weak points), leveling them up as you play, and then purchasing planes and leveling them up as well to enhance their weapons.
 
-New planes and weapons are purchased through currency between stages in order to allow the player enhance their arsenal. 
+New planes and weapons are purchased through currency between stages in order to allow the player the possibility to enhance their arsenal. 
 
 ## Weapons
 
@@ -70,13 +70,17 @@ New planes and weapons are purchased through currency between stages in order to
 
 * **Mega Crush**: Destroys everything on screen.
 
+
+
 ## Items
 
 ## Planes
 
-* F-8E Crusader - Starter aircraft.
+Planes are the way for the player to be able to use different purchasable special weapons. Each plane allows different special weapon choices to buy from the shop, when unlocked.
 
-* F-20 Tigershark
+* **F-8E Crusader**: Starter aircraft for every playable character.
+
+* **F-20 Tigershark**
 
 * F-14D Tomcat
 
