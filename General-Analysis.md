@@ -121,9 +121,4 @@ U.N. Squadron was released by Capcom for the CPS Arcade in 1989, and then in 199
 
 The game was designed with the intent in mind of filling a niche of giving players and potential buyers a base of already known characters to fall into when coming into the game, considering the franchises previous success in both it's manga series and OVA.
 
-
-
-**(SE TIENE QUE HABLAR DE:**
-**Genre, similar games, market positioning.**
-**Technical profile: hardware used (gpu, memory), original resolution, fps, etc.**
-**History of the game: Original creators, date of release, hardware, history of versions, etc)**
+# Enhance "History of the Game", maybe remove "Regional Lockout" (too much wikipedia-ish). Add images if possible/necessary where deemed fit.
