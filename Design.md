@@ -164,47 +164,157 @@ A part from bosses we can find multiple enemies which wistand multiple hits from
 
 ## Levels and Bosses
 
-### Frontline Base 
+# MISSION 1. Frontline Base 
 
 A straightforward level with both air and ground enemy units, and some vertical walls the player has to avoid. The vertical walls usually hold anti-air artillery units which the player has to either avoid at all costs or prioritize destroying.
  
-* **Missile Tank**: A simple boss with almost no movement. Has 2 attacks consisting of a linear barrage of missiles and guided missiles. The glowing beacon can be shot to destroy the guided missiles as they are going to be fired.
+### **ENEMIES**
 
-### Thunderstorm  
+|Name | Money | 
+| ---------- | ---------- |
+|Green Helicopters  | $300 |  
+|Orange Helicopter |$300  |   
+|Green Turret |$500 |   
+| Orange Turret| $500|   
+| Big Turret |$800 | 
+|Tank|$300 | 
+
+### **BOSS**
+|Name | Description |
+| ---------- | ---------- |
+|Missile Tank| A simple boss with almost no movement. Has 2 attacks consisting of a linear barrage of missiles and guided missiles. The glowing beacon can be shot to destroy the guided missiles as they are going to be fired. | 
+
+
+# MISSION 2. Thunderstorm  
 
 A completely aerial level, with enemy planes flying in formation from one end to the other of the screen as well as tougher enemies in the form of jets which shoot hooks at the player.
 
-* **Stealth Bomber**: This boss has 2 main weapons, a rear firing cannon and mines which scatter into 8 shots (which are fired in pairs). 
+### **ENEMIES**
 
-### Forest 
+|Name | Money | 
+| ---------- | ---------- |
+|Propelled hooks  | $0 |  
+|Medium camouflage jet |$300  |   
+|Blue Jet |$300 |   
+| Big Orange jett| $600|   
+| Big camouflage jet |$600 | 
+|Green Fighter Plane|$1200 |
+
+### **BOSS**
+
+|Name | Description |
+| ---------- | ---------- |
+|Stealth Bomber| This boss has 2 main weapons, a rear firing cannon and mines which scatter into 8 shots (which are fired in pairs).  | 
+
+# MISSION 3. Forest 
 
 This level places the player in the center of a populated forest, having him deal with both air and ground units, as well as enemies hidden within the foliage. A new enemy unit is introduced in this level which floats near the player.
 
-* **Forest Fortress**: A slow attacking boss which has canons and missile launchers. The missile launchers act as weak spots when open.
+### **ENEMIES**
 
-### Desert  
+|Name | Money | 
+| ---------- | ---------- |
+|Small camouflage jet  | $300 |  
+|Big camouflage jet |$300  |   
+|Blue Jet |$300 |   
+| Gray Jet| $300|   
+| Brown Plane |$300 | 
+|Grey Missile Tank|$300 |
+|Small Orange Jet|$300 |
+|Orange Missile Tank|$300 |
+|Grey Missile Turret|$300 |
+|Orange Missile Turret|$300 |
+|FlameThrower|$800 |
+
+### **BOSS**
+
+|Name | Description |
+| ---------- | ---------- |
+|Forest Fortress| A slow attacking boss which has canons and missile launchers. The missile launchers act as weak spots when open.  | 
+
+
+# MISSION 4. Desert  
 
 This level makes the player traverse a desert and some caves as he fends off the enemy. It boasts a high number of ground units.
 
-* **Ground Carrier**: This boss can release smaller enemy planes, shoot artillery vertically, as well as shoot missiles and canonballs to the player. The vertical artillery and the plane release bays can be disabled by attacking them in the precise instance (when about to fire or when flashing yellow respectively).
+### **ENEMIES**
 
-### Clouds 
+|Name | Money | 
+| ---------- | ---------- |
+|Green Helicopters  | $300 |  
+|Orange Helicopter |$300  |   
+|Truck |$300 |   
+| Medium camouflage jet| $300|   
+| Blue Jet |$300 | 
+|Grey Missile Turret|$300 |
+|Orange Missile Turret|$300 |
+|Big camouflage jet|$600 |
+|Grey Tank|$600 |
+|Battle Chopper|$1200 |
+
+### **BOSS**
+
+|Name | Description |
+| ---------- | ---------- |
+|Ground Carrie| This boss can release smaller enemy planes, shoot artillery vertically, as well as shoot missiles and canonballs to the player. The vertical artillery and the plane release bays can be disabled by attacking them in the precise instance (when about to fire or when flashing yellow respectively).  | 
+
+
+# MISSION 5. Clouds 
 
 Another aerial based level, where the player is forced to dodge heavily due to the enemy planes patterns.
 
-* **Stealth Fighters**: The boss consists of three Stealth Bombers of smaller size which can shoot missiles forward and spread shots backwards. 
+### **ENEMIES**
 
-### Ocean 1 
+|Name | Money | 
+| ---------- | ---------- |
+|Gray Jet  | $300 |  
+|Small camouflage jet |$300  |   
+
+
+### **BOSS**
+
+|Name | Description |
+| ---------- | ---------- |
+|Stealth Fighters| The boss consists of three Stealth Bombers of smaller size which can shoot missiles forward and spread shots backwards.  | 
+
+# MISSION 6. Ocean 1 
 
 This level is based on air to water combat, making the player fight off a submarine which barrages him with attacks. While the fight unfolds an enemy unit will fly around trying to harm the player.
 
-* **Nuclear Submarine 'Seavet'**: This boss uses two different attacks, a big missile which causes an AOE explosion and a vertical artillery barrage which explodes into mines which then descend slowly.
+### **ENEMIES**
 
-### Ocean 2 
+|Name | Money | 
+| ---------- | ---------- |
+|Brown Jet  | $300 |  
+
+### **BOSS**
+
+|Name | Description |
+| ---------- | ---------- |
+|Nuclear Submarine 'Seavet'| This boss uses two different attacks, a big missile which causes an AOE explosion and a vertical artillery barrage which explodes into mines which then descend slowly.  | 
+
+# MISSION 7. Ocean 2 
 
 A level where the player has to fight against a whole fleet of air and ground enemies above an aircraft.
 
-* **Battleship 'Minks'**: This boss fight is based on the player facing a much bigger enemy which has multiple weapons. The player has to destroy all the elements (weapons, communication towers, etc) on the ship to win the fight.
+### **ENEMIES**
+
+|Name | Money | 
+| ---------- | ---------- |
+|Green Helicopters  | $300 |  
+|Orange Helicopter |$300  |   
+|Boats |$300 |   
+| Small camouflage jet| $300|   
+| Blue Jet |$300 | 
+|Stealth Fighters|$300 |
+|Big camouflage jet|$600 |
+|Big Orange jet|$600 |
+
+### **BOSS**
+
+|Name | Description |
+| ---------- | ---------- |
+|Battleship 'Minks'| This boss fight is based on the player facing a much bigger enemy which has multiple weapons. The player has to destroy all the elements (weapons, communication towers, etc) on the ship to win the fight.|
 
 ### Canyon 
 
@@ -226,4 +336,3 @@ This level pins the player against all the threats he's faced before, as well as
 
 * **Project 4 Ship**: This is the final boss of the game. The fight is based on the player stripping the enemy plane of its defenses (destroying its weapons and hull), until a blue orb is exposed. The blue orb works as weak spot, which the player needs to focus on.
 
-# Need images to add to each theme/Maybe more detail needed on levels and bosses
