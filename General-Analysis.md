@@ -113,6 +113,7 @@ This is a theme we don't usually analyze in thechnical profiles, since it is usu
 ![](https://raw.githubusercontent.com/JanAdell/ScatteredStudio-_U.N._Squadron/master/Wiki%20Contents/General%20Analysis/SNES_Cartridge_Comparison_bottom.jpg)
 > Two SNES cartridges from the Japanese(Top) and US(Bottom) versions.
 
+Regional lockout may occur by many reasons, but in the SNES case it is believed to be due to the closeted nature of Nintendo in the foreign market during the 80's and 90's.
 
 ## History of the Game
 
