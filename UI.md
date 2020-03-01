@@ -1,50 +1,59 @@
+## Screen Analysis
 
-In the beginning we can see this screen
+In the beginning we can see an introductory screen, branding the game's logo, as well as the copyright of the product.
+
 <p align="center">
   <img width="500" height="250" src="https://github.com/JanAdell/ScatteredStudio-_U.N._Squadron/blob/master/Wiki%20Contents/UI/start.jpg?raw=true">
 </p>
-Where the game’s logo appears and the title with the copyright. Before playing, we can do changes in option mode wich include game mode, sound mode and control pad
+
+Before jumping into the game, the player can edit different settings in the Options section, containing gameplay settings, audio settings and game pad settings.
+
 <p align="center">
-  <img width="500" height="250" src="https://github.com/JanAdell/ScatteredStudio-_U.N._Squadron/blob/master/Wiki%20Contents/UI/mode.png">
+  <img width="500" height="300" src="https://github.com/JanAdell/ScatteredStudio-_U.N._Squadron/blob/master/Wiki%20Contents/UI/mode.png">
 </p>
-After you press game start the screen change to a side where you choose a pilot who accampany you the rest of this match
+
+After pressing the Start option, the player will be given the option to choose which pilot they want to play as.
+
 <p align="center">
   <img width="500" height="250" src="https://github.com/JanAdell/ScatteredStudio-_U.N._Squadron/blob/master/Wiki%20Contents/UI/pilot.png?raw=true">
 </p>
-After the choive, appear a man who explain you the mission, then you have to select the stage
+After choosing the pilot the player is going to use, the game moves onto a screen where Commander Shiki Vashtals debriefs the upcoming mission. This happens each time the player begins a new mission.
 <p align="center">
   <img width="500" height="250" src="https://github.com/JanAdell/ScatteredStudio-_U.N._Squadron/blob/master/Wiki%20Contents/UI/mission.png?raw=true">
 </p>
-Then appears in a shop where you can buy weapons or ballets to fight
+
+Then the player is given the option to shop. This option appears between missions, just as the debriefing.
+
 <p align="center">
   <img width="500" height="250" src="https://github.com/JanAdell/ScatteredStudio-_U.N._Squadron/blob/master/Wiki%20Contents/UI/air.png?raw=true">
 </p>
+
 <p align="center">
   <img width="500" height="250" src="https://github.com/JanAdell/ScatteredStudio-_U.N._Squadron/blob/master/Wiki%20Contents/UI/bullets.png?raw=true">
 </p>
-In game we will have a stage where a aircraft shoot bullets damaging enemies and we will analyses the screen when we are playing 
+
+Then the player is brought into the game screen, where he controls a plane and fihts back waves of enemies as he progresses through a level.
+
 <p align="center">
-  <img width="500" height="250" src="https://github.com/JanAdell/ScatteredStudio-_U.N._Squadron/blob/master/Wiki%20Contents/UI/in%20game.jpg?raw=true">
+  <img width="500" height="300" src="https://github.com/JanAdell/ScatteredStudio-_U.N._Squadron/blob/master/Wiki%20Contents/UI/in%20game.jpg?raw=true">
 </p>
 
-- Red: We have all the information about the player 1. We can see the pilot’s name, the score you have get and the money you have won.
+As can be seen above, the player is shown various kinds of information.
 
-- Blue: HP (health point) factor which influence the life (If HP go down until all disappear, you lost 1 life) and the life is another factor which decide you how much time you can play and enjoy the game. The HP will go down if you receive damages by enemies.
+- Red: We can see information about the player, such as score, money they posses, current level and current POW. A portrait of the chosen pilot can also be seen, which reacts to hits and changes depending on the situation.
 
+- Blue: The player is displayed both the energy bar and ammo remaining for thier special weapons. The energy bar (bottom left) represents the player's health gauge. When receiving damage said gauge will decrease, making the player loose a life if it reaches 0. The ammo can be seen on the bottom right, and is represented by a numerical value telling the player how many shots of a certain weapon are remaining.
 
+If all lives are lost, an END GAME screen will appear, asking the player if they want to continue.
 
-When you lost all your lives the game over will appear and ask you for continue or not
 <p align="center">
   <img width="500" height="250" src="https://github.com/JanAdell/ScatteredStudio-_U.N._Squadron/blob/master/Wiki%20Contents/UI/game%20over.jpg?raw=true">
 </p>
-Last you have a diagram where explain you how does the game process
+
+### Workflow Diagram
+
 <p align="center">
-  <img width="500" height="250" src="https://github.com/JanAdell/ScatteredStudio-_U.N._Squadron/blob/master/Wiki%20Contents/UI/Flow%20diagram.JPG?raw=true">
+  <img width="750" height="500" src="https://github.com/JanAdell/ScatteredStudio-_U.N._Squadron/blob/master/Wiki%20Contents/UI/Flow%20diagram.JPG?raw=true">
 </p>
-**- UI (15%):**
 
-**- Workflow of menus: attract player, high scores, end game, etc.**
-
-**- HUD Analysis: each area of the ingame UI explained.**
-
-**- Spritesheet of all the UI elements: typos, buttons, bars, icons, etc.**
+As we can see in the workflow diagram, the main loop is contained between the mission or level screens, debriefing screens and shop screens, which continues until the player has either lost or completed the game.  
