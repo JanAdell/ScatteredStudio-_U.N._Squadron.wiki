@@ -16,6 +16,11 @@ The player can move in 8 degrees of movement with the D-pad or joystick. For att
 
 While in the arcade version each playable carachter was differentiated by which plane they piloted, with the addition of progression and plane shop options in the SNES version, they were given different passives in order to still differentiate them and they were made to begin with the same plane.
 
+<p align="center">
+  <img width="500" height="443" src="https://raw.githubusercontent.com/JanAdell/ScatteredStudio-_U.N._Squadron/master/Wiki%20Contents/Design/tumblr_mx0f6hejPS1t0ow0mo1_r1_500.gif">
+</p>
+
+
 ### Shin Kazama
 
 The main character of the manga series, in game he upgrades his weapons at a faster rate than the other pilots. 
@@ -34,9 +39,6 @@ The sturdiest of the three units, being able to take more hits than the other tw
 
 ![](https://raw.githubusercontent.com/JanAdell/ScatteredStudio-_U.N._Squadron/master/Wiki%20Contents/Design/1049062-greg.jpg)
 
-<p align="center">
-  <img width="500" height="443" src="https://raw.githubusercontent.com/JanAdell/ScatteredStudio-_U.N._Squadron/master/Wiki%20Contents/Design/tumblr_mx0f6hejPS1t0ow0mo1_r1_500.gif">
-</p>
 
 ## Progression 
 
