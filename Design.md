@@ -76,10 +76,51 @@ New planes and weapons are purchased through currency between stages in order to
 
 ## Items
 
-Shin - Lvl 2 = 2 POW; Lvl 3 = 9 POW; Lvl 4 = 18 POW; Lvl 5 = 32 POW; 
-Lvl 6 = 56 POW; Lvl 7 = 80 POW
-Mickey - Lvl 2 = 3 POW; Lvl 3 = 12 POW; Lvl 4 = 22; Lvl 5 = 37 POW
-Greg - Lvl 2 = 4 POW; Lvl 3 = 15 POW; Lvl 4 = 26; Lvl 5 = 42 POW
+* **POW**: Item needed to level up the plane the player is using and, in turn, its main weapon. Orange POWs have a value of 1, while blue ones have a value of 3. POWs are dropped by orange enemies when destroyed.
+
+Below are the charts defining player level depending on POW amount:
+
+**Shin Kazama**
+
+| Level | POW |
+| ---------- | ---------- |
+| 2 | 2 |
+| 3 | 9 |
+| 4 | 18 |
+| 5 | 32 |
+| 6 | 56 |
+| 7 | 80 |
+
+
+**Mickey Simon**
+
+| Level | POW |
+| ---------- | ---------- |
+| 2 | 3 |
+| 3 | 12 |
+| 4 | 22 |
+| 5 | 37 |
+
+**Greg Gates**
+
+| Level | POW |
+| ---------- | ---------- |
+| 2 | 4 |
+| 3 | 15 |
+| 4 | 26 |
+| 5 | 42 |
+
+* **Smart Bomb**: Damages all enemies on screen (will destroy enemies which only require 1 hit to destroy).
+
+* **Energy capsule**: Restores energy to the plain upon pick up.
+
+* **Bonus Star**: White star which grants $50.000 upon collection.
+
+* **Weapon Reload**: Refills weapon ammunition.
+
+* **Windmill**: Grants full plane repair on pick up.
+
+* **Unicorn**: The mascot of U.N. Squadron. Generates an electric field which surrounds the plane allowing the player to take 3 extra hits.
 
 ## Planes
 
