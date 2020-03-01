@@ -70,7 +70,9 @@ New planes and weapons are purchased through currency between stages in order to
 
 * **Mega Crush**: Destroys everything on screen.
 
-
+<p align="center">
+  <img width="500" height="443" src="https://raw.githubusercontent.com/JanAdell/ScatteredStudio-_U.N._Squadron/master/Wiki%20Contents/Design/46693-u-n-squadron-snes-screenshot-choose-which-extra-weapons-you.gif">
+</p>
 
 ## Items
 
